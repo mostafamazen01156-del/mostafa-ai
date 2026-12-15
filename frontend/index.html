@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09090c"><title>MOSTAFA AI</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<div class="brand"><div class="brand-mark">M</div><div><b>MOSTAFA AI</b><small>YOUR AI ASSISTANT</small></div></div>
+<button class="new-chat" id="newChat">＋ محادثة جديدة</button>
+<div class="history-head">المحادثات <button id="clearHistory">مسح</button></div>
+<div class="history-list" id="historyList"></div>
+<div class="sidebar-bottom"><div class="profile"><div class="avatar">M</div><div><b>MOSTAFA</b><small>المساعد الذكي</small></div></div><button class="settings-link" id="openSettings">⚙ الإعدادات</button></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="model-pill"><i class="status-dot"></i><span id="modelLabel">MOSTAFA AI</span><small>مساعدك الذكي</small></div><button class="top-settings" id="openSettingsTop">الإعدادات</button></header>
+<section class="conversation" id="conversation">
+<div class="welcome" id="welcome"><div class="hero-orb"><div class="orbit"></div><div class="orbit orbit-two"></div><div class="orb-core">M</div></div><div class="eyebrow">مرحباً بك في MOSTAFA AI</div><h1>كيف أقدر أساعدك <em>اليوم؟</em></h1><p>اكتب سؤالك أو اختر بداية سريعة للمحادثة.</p><div class="suggestions"><button data-prompt="اشرح لي موضوعاً بطريقة بسيطة"><small>تعلم ومعرفة</small><span>اشرح لي موضوعاً</span></button><button data-prompt="ساعدني في كتابة كود برمجي"><small>برمجة وتطوير</small><span>ساعدني في كتابة كود</span></button><button data-prompt="اكتب لي خطة لتنظيم يومي"><small>إنتاجية</small><span>نظم وقتي</span></button><button data-prompt="ترجم النص التالي إلى العربية"><small>ترجمة</small><span>ترجم لي نصاً</span></button></div></div>
+<div class="messages" id="messages"></div>
+</section>
+<div class="composer-wrap"><div class="composer"><textarea id="prompt" rows="1" placeholder="اكتب رسالتك هنا..."></textarea><div class="composer-actions"><label class="attach" for="fileInput">＋</label><input id="fileInput" type="file" hidden><span class="attach-name" id="attachName"></span><span class="hint">Enter للإرسال · Shift + Enter لسطر جديد</span><button class="send-btn" id="sendBtn">↑</button></div></div><div class="disclaimer">قد يخطئ الذكاء الاصطناعي، راجع المعلومات المهمة.</div></div>
+</main></div>
+<div class="overlay" id="settingsOverlay"><div class="settings-modal"><header><div><b>إعدادات الاتصال</b><small>MOSTAFA AI</small></div><button id="closeSettings">×</button></header><div class="settings-content"><div class="status-card"><i class="status-dot"></i><div><b id="apiStatus">جارٍ فحص الخادم...</b><small>حالة خدمة الرد</small></div></div><label>النموذج</label><div class="read-field" id="settingsModel">غير محدد</div><p class="settings-note">يتم ضبط اتصال الذكاء الاصطناعي من متغيرات بيئة الخادم. لا تضع مفاتيح API داخل المتصفح.</p><div class="settings-actions"><button id="checkApi">فحص الاتصال</button><button class="secondary" id="doneSettings">إغلاق</button></div></div></div></div>
+<script src="https://telegram.org/js/telegram-web-app.js"></script><script>if(window.Telegram&&Telegram.WebApp){Telegram.WebApp.ready();Telegram.WebApp.expand();Telegram.WebApp.onEvent('themeChanged',()=>document.documentElement.dataset.tgTheme=Telegram.WebApp.colorScheme);}</script>
+<script src="/app.js"></script>
+</body></html>
